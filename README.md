@@ -1,16 +1,22 @@
-### Hi ops445 David Akuchie 👋
+### Hi, I'm David Akuchie
 
-<!--
-**dakuchie/dakuchie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud security engineer working on workload identity, Zero Trust and threat detection across AWS, Azure and Google Cloud.
 
-Here are some ideas to get you started:
+#### Featured
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[FedScan](https://github.com/dakuchie/fedscan)**: a static analyzer that finds CI/CD-to-cloud OIDC trust misconfigurations in Terraform, OpenTofu and CloudFormation. It flags federation policies that let tokens from the wrong repository, branch or pull request obtain cloud credentials, and it outputs SARIF for GitHub code scanning or acts as a CI gate.
+
+```bash
+fedscan scan path/to/repo --format sarif --fail-on high
+```
+
+#### Research
+
+*Trusting the Pipeline: Measuring OIDC Workload Identity Federation Misconfigurations Across AWS, Azure and Google Cloud.* Submitted to *Computers & Security*. The measurement pipeline and pseudonymised dataset are in the [FedScan repository](https://github.com/dakuchie/fedscan#reproducing-the-study).
+
+#### Focus areas
+
+- Workload identity federation and CI/CD supply chain security
+- Cloud IAM review and infrastructure-as-code scanning
+- Zero Trust architecture
+- Threat detection
