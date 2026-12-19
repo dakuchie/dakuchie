@@ -12,7 +12,7 @@ fedscan scan path/to/repo --format sarif --fail-on high
 
 #### Research
 
-*Trusting the Pipeline: Measuring OIDC Workload Identity Federation Misconfigurations Across AWS, Azure and Google Cloud.* Submitted to *Computers & Security*. The measurement pipeline and pseudonymised dataset are in the [FedScan repository](https://github.com/dakuchie/fedscan#reproducing-the-study).
+*Trusting the Pipeline: A Census of OIDC Workload Identity Federation Flaws in Human- and LLM-Written Infrastructure Across AWS, Azure and Google Cloud.* Submitted to *Computers & Security*. FedScan and the study's artefacts are in the [FedScan repository](https://github.com/dakuchie/fedscan#reproducing-the-study) and archived on Zenodo: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23446362.svg)](https://doi.org/10.5281/zenodo.23446362)
 
 #### Focus areas
 
